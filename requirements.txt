@@ -1,0 +1,5 @@
+langchain==0.3.27
+langchain-openai==0.3.31
+requests
+datadog-api-client
+python-dotenv
